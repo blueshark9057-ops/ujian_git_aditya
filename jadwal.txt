@@ -1,0 +1,24 @@
+<h2>Jadwal Pelajaran</h2>
+
+<table border="1">
+    <tr>
+        <th>Hari</th>
+        <th>Mata Pelajaran</th>
+        <th>Jam</th>
+    </tr>
+    <tr>
+        <td>Senin</td>
+        <td>Matematika</td>
+        <td>07.30-09.00</td>
+    </tr>
+    <tr>
+        <td>Selasa</td>
+        <td>Bahasa Indonesia</td>
+        <td>09.00-10.30</td>
+    </tr>
+    <tr>
+        <td>Rabu</td>
+        <td>Pemrograman Web</td>
+        <td>10.30-12.00</td>
+    </tr>
+</table>
